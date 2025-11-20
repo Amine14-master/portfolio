@@ -1,0 +1,38 @@
+[
+  {
+    "id": "project-easytea",
+    "title": "EasyTea Commerce Universe",
+    "summary": "A Flutter + Firebase ecosystem orchestrating four synchronized apps for Algerian marketplace logistics.",
+    "tech": ["Flutter", "Firebase", "Cloud Functions", "Google Maps"],
+    "highlight": "Unified admin, vendor, client, and courier experiences for rapid deliveries.",
+    "repo": "https://github.com/Amine14-master/easytea",
+    "position": [14, 0, -18]
+  },
+  {
+    "id": "project-rani",
+    "title": "Rani En Panne Rescue Grid",
+    "summary": "Connected roadside assistance network with Flutter super-apps and real-time distress mapping.",
+    "tech": ["Flutter", "Firebase", "Socket", "Mapbox"],
+    "highlight": "Live distress signals flowing to towing, mechanics, and parts providers.",
+    "repo": "https://github.com/Amine14-master/Rani-en-panne-apps",
+    "position": [18, 0, -14]
+  },
+  {
+    "id": "project-ranienpanne",
+    "title": "RanienPanne Native Android",
+    "summary": "Java Android companion app with Firebase Auth and Material design for on-the-go assistance.",
+    "tech": ["Java", "Firebase", "Material"],
+    "highlight": "Phone-number authentication, AI helper, and realtime service channels.",
+    "repo": "https://github.com/Amine14-master/ranienpanne",
+    "position": [14, 0, -10]
+  },
+  {
+    "id": "project-collab-draw",
+    "title": "Collaborative Drawing Studio",
+    "summary": "React + Vite experiment enabling synchronous sketching with blazing-fast HMR and modern tooling.",
+    "tech": ["React", "Vite", "WebSockets"],
+    "highlight": "Fluid shared canvas for ideation and UI concepting.",
+    "repo": "https://github.com/Amine14-master/collaborative_draw_app",
+    "position": [18, 0, -6]
+  }
+]

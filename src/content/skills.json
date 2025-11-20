@@ -1,0 +1,271 @@
+[
+  {
+    "id": "skill-flutter",
+    "label": "Flutter",
+    "category": "Mobile & Multiplatform",
+    "description": "Crafting unified, high-performance apps for Android, iOS, web, and desktop with material and custom theming.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "EasyTea multi-tenant marketplace",
+      "Rani En Panne rescue ecosystem",
+      "Keyboard Suggestion prototype"
+    ]
+  },
+  {
+    "id": "skill-react",
+    "label": "React.js",
+    "category": "Web Experiences",
+    "description": "Building immersive frontends with React, Vite, and advanced UI systems powered by Tailwind and Framer Motion.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Collaborative drawing app",
+      "Experiential 3D portfolio",
+      "Dashboard and design system consultancy"
+    ]
+  },
+  {
+    "id": "skill-python",
+    "label": "Python",
+    "category": "AI & Data",
+    "description": "Data wrangling, machine learning workflows, and automation scripts with focus on production-ready pipelines.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Predictive maintenance models",
+      "Data visualization notebooks",
+      "AI assisted roadside assistance"
+    ]
+  },
+  {
+    "id": "skill-arduino",
+    "label": "Arduino",
+    "category": "Embedded Systems",
+    "description": "Rapid prototyping of hardware interfaces and IoT telemetry using microcontrollers and sensor fusion.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Vehicle diagnostics rigs",
+      "Smart logistics prototypes",
+      "Interactive installation controllers"
+    ]
+  },
+  {
+    "id": "skill-raspberry",
+    "label": "Raspberry Pi",
+    "category": "Edge Computing",
+    "description": "Deploying edge gateways, media servers, and computer vision workloads with optimized Linux stacks.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Connected rescue beacons",
+      "IoT fleet management",
+      "Interactive museum controllers"
+    ]
+  },
+  {
+    "id": "skill-jetson",
+    "label": "NVIDIA Jetson",
+    "category": "AI Hardware",
+    "description": "Accelerated inference for robotics, perception, and intelligent monitoring with CUDA optimizations.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Real-time hazard detection",
+      "Energy-aware AI deployments",
+      "Rapid model experimentation"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "label": "Artificial Intelligence",
+    "category": "Machine Learning",
+    "description": "Designing complete AI lifecycles: from preprocessing data to training, testing, deploying, and continuously improving models.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Data preprocessing and feature engineering",
+      "Model training, validation, and testing",
+      "Production deployment and monitoring",
+      "Retraining and continuous learning pipelines",
+      "Transfer learning and fine-tuning",
+      "Language model predictors and assistants",
+      "AI copilots for Rani En Panne",
+      "Generative UX and content assistants"
+    ]
+  },
+  {
+    "id": "skill-java",
+    "label": "Java",
+    "category": "Backend & Android",
+    "description": "Architecting robust Android apps and service layers with Firebase integrations and modular code patterns.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "RanienPanne native Android app",
+      "Realtime distress network",
+      "Secure auth flows"
+    ]
+  },
+  {
+    "id": "skill-php",
+    "label": "PHP",
+    "category": "Backend APIs",
+    "description": "Designing reliable APIs and backend portals with Laravel, focusing on maintainable architecture and DX.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Marketplace orchestration",
+      "Admin dashboards",
+      "Partner onboarding systems"
+    ]
+  },
+  {
+    "id": "skill-laravel",
+    "label": "Laravel",
+    "category": "Backend Frameworks",
+    "description": "End-to-end product backbones with queues, broadcasting, and seamless integration to mobile and web clients.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Operations panel for EasyTea",
+      "Telemetry dashboards",
+      "Internal tooling automation"
+    ]
+  },
+  {
+    "id": "skill-firebase",
+    "label": "Firebase",
+    "category": "Cloud Backend",
+    "description": "Auth, realtime database, Firestore, and Cloud Functions powering multi-app ecosystems like EasyTea and Rani En Panne.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Multi-tenant marketplace backend",
+      "Realtime distress signaling",
+      "Serverless business logic flows"
+    ]
+  },
+  {
+    "id": "skill-googlemaps",
+    "label": "Google Maps Platform",
+    "category": "Location Services",
+    "description": "Geocoding, routing, and live map rendering for delivery and roadside assistance experiences.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Courier and vendor routing",
+      "Rescue location visualization",
+      "Service coverage simulations"
+    ]
+  },
+  {
+    "id": "skill-socketio",
+    "label": "Socket.IO",
+    "category": "Realtime Systems",
+    "description": "Low-latency signalling channels for collaborative apps and rescue coordination.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Rani En Panne realtime updates",
+      "Collaborative drawing sessions",
+      "Live status dashboards"
+    ]
+  },
+  {
+    "id": "skill-mapbox",
+    "label": "Mapbox",
+    "category": "Mapping & Visualization",
+    "description": "Custom map styles and vector tiles for showing fleets, incidents, and assets.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Rescue grid visualizations",
+      "Coverage heatmaps",
+      "Location-aware UI components"
+    ]
+  },
+  {
+    "id": "skill-vite",
+    "label": "Vite",
+    "category": "Tooling & Bundlers",
+    "description": "Next-gen build tooling for ultra-fast React development and HMR-driven experiments.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Collaborative drawing studio",
+      "Component playgrounds",
+      "High-speed prototyping"
+    ]
+  },
+  {
+    "id": "skill-websockets",
+    "label": "WebSockets",
+    "category": "Networking",
+    "description": "Persistent bidirectional channels for multi-user experiences and live telemetry.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Shared canvases",
+      "Presence indicators",
+      "Operations monitoring"
+    ]
+  },
+  {
+    "id": "skill-tailwind",
+    "label": "Tailwind CSS",
+    "category": "Design Systems",
+    "description": "Utility-first design language for rapid, consistent UI with glassmorphism and neon themes.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Immersive portfolio UI",
+      "Admin dashboards",
+      "Landing page explorations"
+    ]
+  },
+  {
+    "id": "skill-framer",
+    "label": "Framer Motion",
+    "category": "Motion Design",
+    "description": "Micro-interactions, layout animations, and cinematic transitions for modern interfaces.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "HUD and modal animations",
+      "Entrance and hover effects",
+      "Smooth layout transitions"
+    ]
+  },
+  {
+    "id": "skill-three",
+    "label": "Three.js & R3F",
+    "category": "3D Experiences",
+    "description": "Interactive 3D scenes with React Three Fiber, Drei helpers, and Rapier physics.",
+    "glowColor": "#a6ff3b",
+    "highlights": [
+      "Immersive portfolio grid",
+      "Interactive museum platform",
+      "Physics-based character rig"
+    ]
+  },
+  {
+    "id": "skill-zustand",
+    "label": "Zustand",
+    "category": "State Management",
+    "description": "Minimal, predictable state containers for games, dashboards, and complex UIs.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "Experience store for 3D portfolio",
+      "Realtime UI coordination",
+      "Input scheme & progress tracking"
+    ]
+  },
+  {
+    "id": "skill-cpp",
+    "label": "C++",
+    "category": "Systems & Performance",
+    "description": "Building high-performance modules, algorithms, and native integrations with strong control over memory and execution.",
+    "glowColor": "#35f8ff",
+    "highlights": [
+      "Algorithmic prototypes",
+      "Native extensions and bindings",
+      "Performance-critical components"
+    ]
+  },
+  {
+    "id": "skill-figma",
+    "label": "Figma",
+    "category": "Product & UI Design",
+    "description": "Designing interfaces, design systems, and interactive prototypes that translate cleanly into production code.",
+    "glowColor": "#ff1ecd",
+    "highlights": [
+      "End-to-end product flows",
+      "Design systems and component libraries",
+      "Interactive UX prototypes"
+    ]
+  }
+]
